@@ -12,8 +12,8 @@ This repo currently includes:
 
 ![Thermostatic Fan hardware overview](media/components.png)
 
-## Demonstration
-Video Link: https://youtu.be/iHczlKJyNUk 
+## Video Demonstration
+Link: https://youtu.be/iHczlKJyNUk 
 
 ## Interesting techniques used
 
