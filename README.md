@@ -12,6 +12,9 @@ This repo currently includes:
 
 ![Thermostatic Fan hardware overview](media/components.png)
 
+## Demonstration
+Video Link: https://youtu.be/iHczlKJyNUk 
+
 ## Interesting techniques used
 
 - **I2C bus scanning** to discover connected device addresses (iterates address space and checks ACK):  
