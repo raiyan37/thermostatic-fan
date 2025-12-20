@@ -8,6 +8,10 @@ This repo currently includes:
 - A current sensor test/calibration sketch placeholder: [`Current_Sensor.ino`](Current_Sensor.ino)
 - Arduino IDE keyword mapping for the LCD library: [`keywords.txt`](keywords.txt)
 
+## Hardware overview
+
+![Thermostatic Fan hardware overview](media/components.png)
+
 ## Interesting techniques used
 
 - **I2C bus scanning** to discover connected device addresses (iterates address space and checks ACK):  
